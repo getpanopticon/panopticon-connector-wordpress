@@ -1,5 +1,9 @@
 # Akeeba Panopticon Connector for WordPress
 
+**THIS PROJECT HAS BEEN DISCONTINUED**
+
+[Akeeba Panopticon](https://github.com/getpanopticon/panopticon) has been discontinued, and so has this connector. It is no longer developed or supported. Its repository is being archived. Emails about it will go unanswered, and tickets will be closed without a reply.
+
 Allows you to connect WordPress sites to [Akeeba Panopticon](https://github.com/getpanopticon/panopticon).
 
 > [!IMPORTANT]
